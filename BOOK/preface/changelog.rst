@@ -7,6 +7,9 @@ Below is a list of detailed changes made since the previous release of the book.
 
 **Changelog Entries:**
 
+* **November 02, 2025**
+  * [michele13] - Chagned structure of the table of contents
+
 * **March 25, 2024**
 
   * [michele13] - We can now build all busybox applets with no problems.
