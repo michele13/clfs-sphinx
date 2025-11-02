@@ -1,5 +1,5 @@
-10.1. The End
-=============
+The End
+=======
 
 Well done! The new CLFS system is installed! We wish you much success with your shiny new custom-built Linux system.
 

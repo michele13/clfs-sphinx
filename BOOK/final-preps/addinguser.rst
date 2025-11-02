@@ -1,5 +1,5 @@
-3.2. Adding the CLFS User
-=========================
+Adding the CLFS User
+====================
 
 When logged in as user *root*, making a single mistake can damage or destroy a system. 
 Therefore, we recommend building the packages as an unprivileged user.

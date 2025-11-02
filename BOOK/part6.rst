@@ -1,5 +1,5 @@
-VI. Cleanup and Boot
-====================
+Cleanup and Boot
+================
 
 **Table of Contents**
 

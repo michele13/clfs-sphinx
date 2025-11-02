@@ -1,5 +1,5 @@
-7.6. Setting Hostname
-=====================
+Setting Hostname
+================
 
 Part of the job of the bootscripts is setting the system's hostname. 
 This needs to be configured in the ``/etc/HOSTNAME`` file.

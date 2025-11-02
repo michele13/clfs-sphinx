@@ -1,10 +1,10 @@
-8.5. Netplug-1.2.9.2
-====================
+Netplug-1.2.9.2
+===============
 
 Netplug is a daemon that detects insertion and removal of network cables and reacts to bring up or take down the network interface.
 
-8.5.1. Installation of Netplug
-------------------------------
+Installation of Netplug
+-----------------------
 
 Patch netplug to fix issues:
 
@@ -26,8 +26,8 @@ Install the package:
     make DESTDIR=${CLFS}/targetfs install
 
 
-8.5.2. Installation of Netplug Bootscripts
-------------------------------------------
+Installation of Netplug Bootscripts
+-----------------------------------
 
 From the clfs-bootscripts package, install the Netplug bootscripts:
 
@@ -35,7 +35,7 @@ From the clfs-bootscripts package, install the Netplug bootscripts:
 
     make install-netplug DESTDIR=${CLFS}/targetfs
 
-8.5.3. Contents of Netplug
---------------------------
+Contents of Netplug
+-------------------
 
 **Installed programs:** /sbin/netplugd

@@ -1,11 +1,11 @@
-4.8. musl-1.2.5 
-===============
+musl-1.2.5 
+==========
 
 The musl package contains the main C library. This library provides the basic routines for allocating memory, searching directories, 
 opening and closing files, reading and writing files, string handling, pattern matching, arithmetic, and so on.
 
-4.8.1. Installation of musl
----------------------------
+Installation of musl
+--------------------
 
 Configure the package:
 
@@ -28,8 +28,8 @@ Install the package:
 
     DESTDIR=${CLFS}/cross-tools/${CLFS_TARGET} make install
     
-4.8.2 Installation of libssp_nonshared.a
-----------------------------------------
+Installation of libssp_nonshared.a
+----------------------------------
 
 Create a C file that includes a function required to build programs, like dropbear, that
 require stack protection.
@@ -58,8 +58,8 @@ Copy the library:
 
 .. _contents-musl:
 
-4.8.3. Contents of musl
------------------------
+Contents of musl
+----------------
 
 
 | **Installed Programs:**   ld-musl.so.0

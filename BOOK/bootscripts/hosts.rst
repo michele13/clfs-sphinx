@@ -1,5 +1,5 @@
-7.7. Customizing the /etc/hosts File
-====================================
+Customizing the /etc/hosts File
+===============================
 
 If a network card is to be configured, decide on the IP address, FQDN, and possible aliases for use in the ``/etc/hosts`` file. The syntax is::
 

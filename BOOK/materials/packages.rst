@@ -1,5 +1,5 @@
-2.3 All Packages
-================
+All Packages
+============
 
 Download or otherwise obtain the following packages: 
 

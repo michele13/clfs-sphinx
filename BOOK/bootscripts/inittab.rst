@@ -1,5 +1,5 @@
-7.5. Creating /etc/inittab 
-==========================
+Creating /etc/inittab 
+=====================
 
 Is the file that specifices how to boot and shutdown a system.
 

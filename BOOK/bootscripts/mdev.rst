@@ -1,10 +1,10 @@
-7.3. Configure mdev 
-===================
+Configure mdev 
+==============
 
 Is a BusyBox replacement of udev. With a different rule base.
 
-7.3.1. Creating /etc/mdev.conf
-------------------------------
+Creating /etc/mdev.conf
+-----------------------
 
 
 Now we will create the mdev.conf file for use with our system:

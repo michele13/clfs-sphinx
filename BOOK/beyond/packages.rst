@@ -1,5 +1,5 @@
-8.2. Beyond CLFS Packages
-=========================
+Beyond CLFS Packages
+====================
 
 Download or otherwise obtain the following packages:
 

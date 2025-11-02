@@ -1,5 +1,5 @@
-4. Constructing Cross-Compile Tools (ARM)
-=========================================
+Constructing Cross-Compile Tools (ARM)
+======================================
 
 **Table of contents**
 

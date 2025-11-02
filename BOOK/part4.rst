@@ -1,5 +1,5 @@
-IV. Building the CLFS System 
-============================
+Building the CLFS System 
+========================
 
 **Table of Contents**
 

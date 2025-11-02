@@ -1,10 +1,10 @@
-vi. Open Publication License
+Open Publication License
 ============================
 
 **v1.0, 8 June 1999**
 
-I. REQUIREMENTS ON BOTH UNMODIFIED AND MODIFIED VERSIONS
---------------------------------------------------------
+REQUIREMENTS ON BOTH UNMODIFIED AND MODIFIED VERSIONS
+-----------------------------------------------------
 
 The Open Publication works may be reproduced and distributed in whole or in part, in any medium physical or electronic, provided that the terms of this license are adhered to, and that this license or an incorporation of it by reference (with any options elected by the author(s) and/or publisher) is displayed in the reproduction.
 
@@ -18,13 +18,13 @@ Commercial redistribution of Open Publication-licensed material is permitted.
 
 Any publication in standard (paper) book form shall require the citation of the original publisher and author. The publisher and author's names shall appear on all outer surfaces of the book. On all outer surfaces of the book the original publisher's name shall be as large as the bridgehead of the work and cited as possessive with respect to the bridgehead.
 
-II. COPYRIGHT
--------------
+COPYRIGHT
+---------
 
 The copyright to each Open Publication is owned by its author(s) or designee.
 
-III. SCOPE OF LICENSE
----------------------
+SCOPE OF LICENSE
+----------------
 
 The following license terms apply to all Open Publication works, unless otherwise explicitly stated in the document.
 
@@ -34,8 +34,8 @@ SEVERABILITY. If any part of this license is found to be unenforceable in any ju
 
 NO WARRANTY. Open Publication works are licensed and provided "as is" without warranty of any kind, express or implied, including, but not limited to, the implied warranties of merchantability and fitness for a particular purpose or a warranty of non-infringement.
 
-IV. REQUIREMENTS ON MODIFIED WORKS
-----------------------------------
+REQUIREMENTS ON MODIFIED WORKS
+------------------------------
 
 All modified versions of documents covered by this license, including translations, anthologies, compilations and partial documents, must meet the following requirements:
 
@@ -49,8 +49,8 @@ All modified versions of documents covered by this license, including translatio
 
 5. The original author's (or authors') name(s) may not be used to assert or imply endorsement of the resulting document without the original author's (or authors') permission.
 
-V. GOOD-PRACTICE RECOMMENDATIONS
---------------------------------
+GOOD-PRACTICE RECOMMENDATIONS
+-----------------------------
 
 In addition to the requirements of this license, it is requested from and strongly recommended of redistributors that:
 
@@ -60,8 +60,8 @@ In addition to the requirements of this license, it is requested from and strong
 
 3. Finally, while it is not mandatory under this license, it is considered good form to offer a free copy of any hardcopy and CD-ROM expression of an Open Publication-licensed work to its author(s).
 
-VI. LICENSE OPTIONS
--------------------
+LICENSE OPTIONS
+---------------
 
 The author(s) and/or publisher of an Open Publication-licensed document may elect certain options by appending language to the reference to or copy of the license. These options are considered part of the license instance and must be included with the license (or its incorporation by reference) in derived works.
 

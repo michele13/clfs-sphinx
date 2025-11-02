@@ -1,10 +1,10 @@
-8.4. Zlib-1.3.1
-===============
+Zlib-1.3.1
+==========
 
 The Zlib package contains compression and decompression routines used by some programs.
 
-8.4.1. Installation of Zlib
----------------------------
+Installation of Zlib
+--------------------
 
 Prepare Zlib for compilation and set to optimize for size: 
 
@@ -38,8 +38,8 @@ Copy only the shared library into the target file system and ensure that its sym
     cp -v ${CLFS}/cross-tools/${CLFS_TARGET}/lib/libz.so.1.3.1 ${CLFS}/targetfs/lib/
     ln -sv libz.so.1.3.1 ${CLFS}/targetfs/lib/libz.so.1
 
-8.4.2. Contents of Zlib
------------------------
+Contents of Zlib
+----------------
 
 **Installed libraries:** libz.[a,so]
 

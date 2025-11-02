@@ -1,5 +1,5 @@
-vii. Master Changelog
-=====================
+Master Changelog
+================
 
 This is version GIT-20240401 of the Cross-Compiled Linux From Scratch book, dated April 01, 2024. If this book is more than six months old, a newer and better version is probably already available. To find out, please check one of the mirrors via http://trac.clfs.org/.
 

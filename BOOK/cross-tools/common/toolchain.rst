@@ -1,5 +1,5 @@
-4.10. ToolChain Variables
--------------------------
+ToolChain Variables
+-------------------
 
 Setup target-specific variables for the compiler, linker, and other compile-time tools. For the compiler and linker,
 use the target file system directory as a sysroot rather than the sysroot we setup before for the cross-tools. 

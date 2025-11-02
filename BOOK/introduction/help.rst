@@ -1,5 +1,5 @@
-1.4. Help
-=========
+Help
+====
 
 If an issue or a question is encountered while working through this book, check the FAQ page at http://trac.clfs.org/wiki/faq#generalfaq. 
 Questions are often already answered there. If your question is not answered on this page, try to find the source of the problem. 
@@ -11,8 +11,8 @@ lists first. So for us to offer the best assistance possible, you need to do som
 This allows us to focus on the more unusual support needs. If your searches do not produce a solution, please include all relevant
 information (mentioned below) in your request for help. 
 
-1.4.1. Things to Mention
-------------------------
+Things to Mention
+-----------------
 
 Apart from a brief explanation of the problem being experienced, the essential things to include in any request for help are:
 
@@ -30,8 +30,8 @@ Apart from a brief explanation of the problem being experienced, the essential t
     After all, the CLFS project is about personal preference. Be upfront about any changes to the established 
     procedure—this helps us evaluate and determine possible causes of your problem.
 
-1.4.2. Configure Script Problems
---------------------------------
+Configure Script Problems
+-------------------------
 
 If something goes wrong while running the **configure** script, review the ``config.log`` file. This file may contain the errors you 
 encountered during configure. It often logs errors that may have not been printed to the screen. 
@@ -39,8 +39,8 @@ Include only the relevant lines if you need to ask for help.
 
 .. _ch-intro-askforhelp-compilation-problems:
 
-1.4.3. Compilation Problems
----------------------------
+Compilation Problems
+--------------------
 
 Both the screen output and the contents of various files are useful in determining the cause of compilation problems. 
 The screen output from the **configure** script and the **make** run can be helpful. It is not necessary to include the entire output,

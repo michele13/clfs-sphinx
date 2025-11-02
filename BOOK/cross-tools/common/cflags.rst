@@ -1,5 +1,5 @@
-4.2. Build CFLAGS 
-=================
+Build CFLAGS 
+============
 
 ``CFLAGS`` must not be set during the building of cross-tools.
 

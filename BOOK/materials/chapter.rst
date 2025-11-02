@@ -1,5 +1,5 @@
-2. Build Directory, Packages, and Patches 
-=========================================
+Build Directory, Packages, and Patches 
+======================================
 
 **Table of Contents**
 

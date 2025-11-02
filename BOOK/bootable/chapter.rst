@@ -1,5 +1,5 @@
-6. Making the CLFS System Bootable 
-==================================
+Making the CLFS System Bootable 
+===============================
 
 **Table of Contents**
 

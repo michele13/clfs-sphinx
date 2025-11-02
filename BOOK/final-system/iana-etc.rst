@@ -1,10 +1,10 @@
-5.7. iana-etc-|iana_ver|
-============================
+iana-etc-|iana_ver|
+===================
 
 The iana-etc package provides data for network services and protocols.
 
-5.7.1. Installation of Iana-Etc
--------------------------------
+Installation of Iana-Etc
+------------------------
 
 For this package, we only need to copy the files into place:
 
@@ -12,8 +12,8 @@ For this package, we only need to copy the files into place:
     
     cp services protocols ${CLFS}/targetfs/etc
 
-5.7.2. Contents of iana-etc
----------------------------
+Contents of iana-etc
+--------------------
 **Installed files:** /etc/protocols and /etc/services
 
 Short Descriptions

@@ -1,5 +1,5 @@
-7.4. Creating /etc/profile
-==========================
+Creating /etc/profile
+=====================
 
 Is the file that specifices how your environment will function.
 

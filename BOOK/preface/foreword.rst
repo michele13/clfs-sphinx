@@ -1,5 +1,5 @@
-i. Foreword
-===========
+Foreword
+========
 
 The Linux From Scratch Project has seen many changes in the few years of its existence. I personally became involved with the project in 2000, around the time of the 3.x releases. At that time, the build process was to create static binaries with the host system, then chroot and build the final binaries on top of the static ones.
 

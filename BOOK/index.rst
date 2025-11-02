@@ -4,7 +4,7 @@
    contain the root `toctree` directive.
 
 Cross-Compiled Linux From Scratch - Embedded
-==========================================================
+============================================
 
 Version: |version|
 
@@ -16,6 +16,7 @@ Version: |version|
 
 .. toctree::
    :titlesonly:
+   :numbered:
    
    preface/preface
    part1

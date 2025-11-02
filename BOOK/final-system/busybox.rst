@@ -1,5 +1,5 @@
-5.6. BusyBox-|busybox_ver|
-==========================
+BusyBox-|busybox_ver|
+=====================
 
 BusyBox combines tiny versions of many common UNIX utilities into a single small executable. 
 It provides replacements for most of the utilities you usually find in GNU fileutils, shellutils, etc. 
@@ -8,8 +8,8 @@ the options that are included provide the expected functionality and behave very
 BusyBox provides a fairly complete environment for any small or embedded system. ù
 
 
-5.6.1. Installation of BusyBox
-------------------------------
+Installation of BusyBox
+-----------------------
 
 First ensure the BusyBox source is completely clean:
 
@@ -55,7 +55,7 @@ If you're going to build your kernel with modules, you will need to make sure de
     cp -v examples/depmod.pl ${CLFS}/cross-tools/bin
     chmod -v 755 ${CLFS}/cross-tools/bin/depmod.pl
 
-5.6.2. Contents of BusyBox
---------------------------
+Contents of BusyBox
+-------------------
 
 **Installed programs:** To be Written

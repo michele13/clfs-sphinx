@@ -1,5 +1,5 @@
-2.1. Introduction
-=================
+Introduction
+============
 
 This chapter creates a directory where the cross compiler toolchain wil be built and a directory where sources are kept. 
 It includes a list of packages that need to be downloaded for building a basic Linux system.

@@ -1,5 +1,5 @@
-5. Installing Basic System Software 
-===================================
+Installing Basic System Software 
+================================
 
 **Table of Contents**
 

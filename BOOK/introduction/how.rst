@@ -1,5 +1,5 @@
-1.1. How to Build a CLFS System
-===============================
+How to Build a CLFS System
+==========================
 
 The CLFS system will be built by using a previously installed Linux distribution (such as Debian, Fedora, Mandriva, SUSE, or Ubuntu). 
 This existing Linux system (the host) will be used as a starting point to provide necessary programs, including a compiler, linker, 

@@ -1,10 +1,10 @@
-4.6. Binutils-|binutils_ver|
-============================
+Binutils-|binutils_ver|
+=======================
 
 The Binutils package contains a linker, an assembler, and other tools for handling object files.
 
-4.6.1. Installation of Cross Binutils
--------------------------------------
+Installation of Cross Binutils
+------------------------------
 
 It is important that Binutils be the first package compiled because both the C library and GCC perform various tests on the available linker
 and assembler to determine which of their own features to enable.
@@ -67,8 +67,8 @@ Install the package:
   make install
 
 
-4.6.2. Contents of Binutils
----------------------------
+Contents of Binutils
+--------------------
 
 .. .. parsed-literal::
 

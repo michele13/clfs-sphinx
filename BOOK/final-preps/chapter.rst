@@ -1,5 +1,5 @@
-3. Final Preparations 
-=====================
+Final Preparations 
+==================
 
 **Table of Contents**
 

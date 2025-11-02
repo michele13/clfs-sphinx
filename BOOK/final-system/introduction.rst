@@ -1,5 +1,5 @@
-5.1. Introduction 
-=================
+Introduction 
+============
 
 In this chapter, we enter the building site and start constructing the CLFS system in earnest. The installation of this software is straightforward. 
 Although in many cases the installation instructions could be made shorter and more generic, we have opted to provide the full instructions for every 

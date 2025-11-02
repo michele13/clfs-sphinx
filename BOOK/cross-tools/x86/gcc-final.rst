@@ -1,11 +1,11 @@
-4.9. GCC-|gcc_ver| - Final
-==========================
+GCC-|gcc_ver| - Final
+=====================
 
 The GCC package contains the GNU compiler collection, which includes the C compiler. 
 This second build of GCC will produce the final cross compiler which will use the previously built C library.
 
-4.9.1. Installation of GCC Cross Compiler
------------------------------------------
+Installation of GCC Cross Compiler
+----------------------------------
 
 GCC requires the GMP, MPFR, and MPC packages to either be present on the host or to be present in source form within the gcc source tree. 
 Unpack these into the GCC directory after unpacking GCC:
@@ -75,8 +75,8 @@ Install the package:
 
 .. _contents-gcc:
 
-4.9.2. Contents of GCC
-----------------------
+Contents of GCC
+---------------
 
 | **Installed programs:** gcc, and gcov
 | **Installed libraries:** libgcc.a, libgcc_eh.a, and libgcc_s.so

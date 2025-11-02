@@ -1,13 +1,13 @@
-8.6. Dropbear-2022.83
-=====================
+Dropbear-2022.83
+================
 
 Dropbear is a relatively small SSH server and client. Dropbear has a small memory footprint suitable for memory-constrained environments, 
 while still having the same features as OpenSSH. It does not depend on OpenSSL and it has a MIT style license.
 
 Dropbear depends on zlib.
 
-8.6.1. Installation of Dropbear
--------------------------------
+Installation of Dropbear
+------------------------
 
 Fix dropbear so it doesn't install man pages:
 
@@ -53,8 +53,8 @@ Create the directory for the dropbear key files:
 
     install -dv ${CLFS}/targetfs/etc/dropbear
 
-8.6.2. Installation of Dropbear Bootscripts
--------------------------------------------
+Installation of Dropbear Bootscripts
+------------------------------------
 
 From the clfs-bootscripts package, install the Dropbear bootscripts:
 
@@ -62,7 +62,7 @@ From the clfs-bootscripts package, install the Dropbear bootscripts:
 
     make install-dropbear DESTDIR=${CLFS}/targetfs
 
-8.6.3. Contents of Dropbear
----------------------------
+Contents of Dropbear
+--------------------
 
 **Installed programs:** /usr/bin/dropbearmulti

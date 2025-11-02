@@ -1,5 +1,5 @@
-8.3. Beyond CLFS Patches
-========================
+Beyond CLFS Patches
+===================
 
 In addition to the packages, several patches are also required. These patches correct any mistakes in the packages that should be fixed by 
 the maintainer. The patches also make small modifications to make the packages easier to work with. The following patches will be needed in order to 

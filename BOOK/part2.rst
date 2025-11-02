@@ -1,5 +1,5 @@
-II. Preparing for the Build 
-===========================
+Preparing for the Build 
+=======================
 
 **Table of Contents**
 

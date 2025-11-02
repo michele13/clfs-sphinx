@@ -1,5 +1,5 @@
-4.4. Create the Cross Tools Sysroot Directory
-=============================================
+Create the Cross Tools Sysroot Directory
+========================================
 
 Create a sysroot directory which will be used when building the cross compiler and link its ``usr`` directory to itself 
 such that everything installs to the sysroot: 

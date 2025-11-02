@@ -1,10 +1,10 @@
-7.2. CLFS-Bootscripts-|bootscripts_ver| 
-=======================================
+CLFS-Bootscripts-|bootscripts_ver| 
+==================================
 
 The CLFS-Bootscripts package contains a set of scripts to start/stop the CLFS system at bootup/shutdown.
 
-7.2.1. Installation of CLFS-Bootscripts
----------------------------------------
+Installation of CLFS-Bootscripts
+--------------------------------
 
 
 .. Important::
@@ -19,8 +19,8 @@ Install the package:
     make DESTDIR=${CLFS}/targetfs install-bootscripts
 
 
-7.2.2. Contents of CLFS-Bootscripts
------------------------------------
+Contents of CLFS-Bootscripts
+----------------------------
 
 **Installed scripts:** functions, startup, shutdown, and syslog.
 

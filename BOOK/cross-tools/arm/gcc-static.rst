@@ -1,10 +1,10 @@
-4.7. GCC-|gcc_ver| - Static
-===========================
+GCC-|gcc_ver| - Static
+======================
 
 The GCC package contains the GNU compiler collection, which includes the C compiler. This build of GCC is mainly done so that the C library can be built next.
 
-4.7.1. Installation of Cross GCC Compiler with Static libgcc and no Threads
----------------------------------------------------------------------------
+Installation of Cross GCC Compiler with Static libgcc and no Threads
+--------------------------------------------------------------------
 
 GCC requires the GMP, MPFR, and MPC packages to either be present on the host or to be present in source form within the gcc source tree. 
 Unpack these into the GCC directory after unpacking GCC:

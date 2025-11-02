@@ -1,11 +1,11 @@
-8.7. Wireless Tools-29
-======================
+Wireless Tools-29
+=================
 
 Wireless Tools is the reference implementation of tools supporting the ability to manipulate the Wireless Extensions API supported by most wireless 
 LAN networking drivers.
 
-8.7.1. Installation of Wireless Tools
--------------------------------------
+Installation of Wireless Tools
+------------------------------
 
 Wireless Tools' Makefile contains explicitly which gcc, ar, and ranlib to use. Make sure the ${CLFS}/cross-tools versions of these programs are used 
 instead of the host's:
@@ -33,8 +33,8 @@ Install the package:
     
     make install PREFIX=${CLFS}/targetfs/usr
 
-8.7.2. Contents of Wireless Tools
----------------------------------
+Contents of Wireless Tools
+--------------------------
 
 | **Installed programs:** iwconfig, iwevent, iwgetid, iwlist, iwpriv, and iwspy
 | **Installed libraries:** libiw.so

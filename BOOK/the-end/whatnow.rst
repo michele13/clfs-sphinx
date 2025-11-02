@@ -1,5 +1,5 @@
-10.2. What Now? 
-===============
+What Now? 
+=========
 Thank you for reading this CLFS book. We hope that you have found this book helpful and have learned more about the system creation process.
 
 Now that the CLFS system is installed, you may be wondering “What next?” To answer that question, we have compiled a list of resources for you.

@@ -1,5 +1,5 @@
-9.2. Copy to Target
-===================
+Copy to Target
+==============
 
 We just created a cleaned-up version of our build, now compress it so it can be archived and transferred to the target.
 

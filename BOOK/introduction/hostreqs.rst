@@ -1,5 +1,5 @@
-1.2 Host System Requirements
-============================
+Host System Requirements
+========================
 
 You should be able to build a CLFS system from just about any recent Linux distrubtion. Your host system should have the following software with the minimum versions indicated. Also note that many distributions will place software headers into separate packages, often in the form of “[package-name]-devel” or “[package-name]-dev”. Be sure to install those if your distribution provides them. 
 

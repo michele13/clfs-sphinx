@@ -1,5 +1,5 @@
-4.3. Build Variables
-====================
+Build Variables
+===============
 
 ABI Variables
 -------------

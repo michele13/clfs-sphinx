@@ -1,5 +1,5 @@
-8. Beyond CLFS Embedded
-=======================
+Beyond CLFS Embedded
+====================
 
 **Table of Contents**
 

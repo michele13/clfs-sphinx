@@ -1,5 +1,5 @@
-4. Constructing Cross-Compile Tools (MIPS)
-==========================================
+Constructing Cross-Compile Tools (MIPS)
+=======================================
 
 **Table of contents**
 

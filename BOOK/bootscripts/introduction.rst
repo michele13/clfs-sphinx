@@ -1,5 +1,5 @@
-7.1. Introduction
-=================
+Introduction
+============
 
 This chapter details how to install and configure the CLFS-Bootscripts package. Most of these scripts will work without modification, but a few require
 additional configuration files because they deal with hardware-dependent information.

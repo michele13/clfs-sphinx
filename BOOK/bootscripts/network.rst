@@ -1,5 +1,5 @@
-7.8. Configuring the network Script 
-===================================
+Configuring the network Script 
+==============================
 
 Which interfaces are brought up and down by the network utilities depends on the files and directories in the ``/etc/network`` directory. 
 The ``interfaces`` file should contain a description of the interfaces, as done by Debian, and each of the directories contain scripts for actions 

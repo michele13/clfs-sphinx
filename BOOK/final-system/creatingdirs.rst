@@ -1,5 +1,5 @@
-5.2. Creating Directories
-=========================
+Creating Directories
+====================
 
 It is time to create some structure in the target CLFS file system. Create a standard directory tree by issuing the following commands: 
 
@@ -19,7 +19,7 @@ The first mode change ensures that not just anybody can enter the ``/root`` dire
 directory. The second mode change makes sure that any user can write to the ``/tmp`` and ``/var/tmp`` directories, but cannot remove another user's 
 files from them. The latter is prohibited by the so-called “sticky bit,” the highest bit (1) in the 1777 bit mask. 
 
-5.2.1. FHS Compliance Note
---------------------------
+FHS Compliance Note
+-------------------
 
 The directory tree is based on the Filesystem Hierarchy Standard (FHS) (available at http://refspecs.linuxfoundation.org/fhs.shtml).

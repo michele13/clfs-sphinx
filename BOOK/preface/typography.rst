@@ -1,5 +1,5 @@
-iv. Typography
-==============
+Typography
+==========
 
 To make things easier to follow, there are a few typographical conventions used throughout this book. This section contains some examples of the typographical format found throughout Linux From Scratch.
 

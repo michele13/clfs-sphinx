@@ -1,5 +1,5 @@
-viii. Cross-LFS Acknowledgements 
-================================
+Cross-LFS Acknowledgements 
+==========================
 
 The CLFS team would like to acknowledge people who have assisted in making the book what it is today.
 

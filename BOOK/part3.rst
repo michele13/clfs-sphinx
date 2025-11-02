@@ -1,5 +1,5 @@
-III. Make the Cross-Compile Tools
-=================================
+Make the Cross-Compile Tools
+============================
 
 **Table of contents**
 

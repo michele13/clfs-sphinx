@@ -1,10 +1,10 @@
-6.3. Linux-|linux_ver|
-======================
+Linux-|linux_ver|
+=================
 
 The Linux package contains the Linux kernel.
 
-6.3.1. Installation of the kernel
----------------------------------
+Installation of the kernel
+--------------------------
 
 Building the kernel involves a few steps—configuration, compilation, and installation. Read the ``README`` file in the kernel source tree for alternative 
 methods to the way this book configures the kernel.
@@ -78,8 +78,8 @@ that was just compiled. It is a good idea to keep this file for future reference
 The resulting kernel will be located within the ``arch/${CLFS_ARCH}/boot``. There may be more than one version of the same kernel, simply with different 
 compression or bootloader helpers added. Follow your bootloader's instructions on how to copy the kernel to the final system. 
 
-6.3.2. Contents of Linux
-------------------------
+Contents of Linux
+-----------------
 
 **Installed files:** .config, Image files, and System.map
 

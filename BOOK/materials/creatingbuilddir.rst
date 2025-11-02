@@ -1,5 +1,5 @@
-2.2 Creating Build and Sources Directories
-==========================================
+Creating Build and Sources Directories
+======================================
 
 Create a directory for the CLFS build. The exact location is up to you but depending on the location you choose, you may need to do this as the root user:
 

@@ -1,5 +1,5 @@
-10. The End
-===========
+The End
+=======
 
 .. toctree::
     :titlesonly:

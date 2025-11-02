@@ -1,5 +1,5 @@
-6.4. Bootloaders
-================
+Bootloaders
+===========
 
 There are many different bootloaders. Creating detailed instructions on how to use even the more popular ones is difficult as each architecture and 
 board often has different levels of support or configuration options within each bootloader. Often, development kits will ship with a bootloader 

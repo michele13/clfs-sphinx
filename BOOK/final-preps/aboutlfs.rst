@@ -1,5 +1,5 @@
-3.1 About $CLFS
-===============
+About $CLFS
+===========
 
 Throughout this book, the environment variable ``CLFS`` will be used several times. It is paramount that this variable is always defined. 
 It should be set to the mount point chosen for the CLFS partition. Check that the ``CLFS`` variable is set up properly with:

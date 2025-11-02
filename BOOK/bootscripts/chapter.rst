@@ -1,5 +1,5 @@
-7. Setting Up System Bootscripts 
-================================
+Setting Up System Bootscripts 
+=============================
 
 **Table of Contents**
 

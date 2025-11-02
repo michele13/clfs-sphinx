@@ -1,5 +1,5 @@
-9. Backup and Cleanup
-=====================
+Backup and Cleanup
+==================
 
 .. toctree::
     :titlesonly:

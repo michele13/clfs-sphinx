@@ -1,5 +1,5 @@
-4. Constructing Cross-Compile Tools (x86)
-=========================================
+Constructing Cross-Compile Tools (x86)
+======================================
 
 **Table of contents**
 

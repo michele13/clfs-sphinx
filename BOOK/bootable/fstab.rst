@@ -1,5 +1,5 @@
-6.2. Creating the /etc/fstab File
-=================================
+Creating the /etc/fstab File
+============================
 
 The ``/etc/fstab`` file is used by some programs to determine where file systems are to be mounted by default, in which order, and which must be 
 checked (for integrity errors) prior to mounting. For our embedded system, the bootloader will tell Linux where to find the root file system and we 

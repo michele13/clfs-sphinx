@@ -1,5 +1,5 @@
-1. Introduction
-===============
+Introduction
+============
 
 **Table of Contents**
 

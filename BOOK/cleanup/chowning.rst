@@ -1,5 +1,5 @@
-9.1. Changing the Ownership of the CLFS System
-==============================================
+Changing the Ownership of the CLFS System
+=========================================
 
 Throughout the book, every package has been compiled and installed as the *clfs* user. The final system should be owned by *root*.
 

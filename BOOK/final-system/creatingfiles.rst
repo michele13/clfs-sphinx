@@ -1,5 +1,5 @@
-5.3. Creating the passwd, group, and lastlog Files 
-==================================================
+Creating the passwd, group, and lastlog Files 
+=============================================
 
 A proper Linux system maintains a list of the mounted file systems in the file ``/etc/mtab``. 
 With the way our embedded system is designed, we will be using a symlink to ``/proc/mounts``: 

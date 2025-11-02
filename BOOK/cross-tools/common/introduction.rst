@@ -1,12 +1,12 @@
-4.1. Introduction
-=================
+Introduction
+============
 
 This chapter shows you how to create cross platform tools.
 
 If for some reason you have to stop and come back later, remember to use the **su - clfs** command, and it will setup the build environment that you left. 
 
-4.1.1. Common Notes
--------------------
+Common Notes
+------------
 
 .. Important::
     Before issuing the build instructions for a package, the package should be unpacked as user *clfs*, 
