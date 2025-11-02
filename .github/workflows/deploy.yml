@@ -21,7 +21,7 @@ jobs:
 
         # Install dependencies (Sphynx)
         - name: Setup Sphynx
-          run:  pip install -U sphinx  furo sphinx-rtd-theme
+          run:  pip install -U sphinx furo sphinx-rtd-theme sphinx-design
 
         # Build Sphynx HTML
 

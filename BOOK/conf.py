@@ -30,7 +30,7 @@ rst_epilog = """
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 
 extensions = [ 
-   'sphinx.ext.duration',
+   'sphinx.ext.duration', 'sphinx_design',
 ]
 
 templates_path = ['_templates']
