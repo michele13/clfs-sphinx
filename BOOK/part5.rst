@@ -1,9 +1,10 @@
 Beyond CLFS Embedded
 ====================
 
-**Table of Contents**
+
 
 .. toctree::
     :titlesonly:
+    :caption: **Table of Contents**
     
     beyond/chapter

@@ -1,10 +1,11 @@
 Setting Up System Bootscripts 
 =============================
 
-**Table of Contents**
+
 
 .. toctree::
     :titlesonly:
+    :caption: Table of contents
 
     introduction
     bootscripts

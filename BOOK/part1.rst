@@ -1,10 +1,11 @@
 Introduction
 ============
 
-**Table of Contents**
+
 
 
 .. toctree::
+  :caption: Table of contents
 
   introduction/chapter
 

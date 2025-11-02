@@ -1,10 +1,11 @@
 Making the CLFS System Bootable 
 ===============================
 
-**Table of Contents**
+
 
 .. toctree::
     :titlesonly:
+    :caption: Table of contents
 
     introduction
     fstab

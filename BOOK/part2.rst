@@ -1,9 +1,10 @@
 Preparing for the Build 
 =======================
 
-**Table of Contents**
+
 
 .. toctree::
+    :caption: Table of contents
     materials/chapter
     final-preps/chapter
 

@@ -1,9 +1,10 @@
 Final Preparations 
 ==================
 
-**Table of Contents**
+
 
 .. toctree::
+    :caption: Table of contents
     aboutlfs
     addinguser
     settingenvironment

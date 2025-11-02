@@ -1,10 +1,11 @@
 Installing Basic System Software 
 ================================
 
-**Table of Contents**
+
 
 .. toctree::
     :titlesonly:
+    :caption: Table of contents
 
     introduction
     creatingdirs

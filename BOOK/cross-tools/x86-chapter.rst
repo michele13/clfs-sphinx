@@ -1,10 +1,11 @@
 Constructing Cross-Compile Tools (x86)
 ======================================
 
-**Table of contents**
+
 
 .. toctree::
     :titlesonly:
+    :caption: Table of contents
 
     common/introduction
     common/cflags

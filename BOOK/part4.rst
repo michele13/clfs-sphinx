@@ -1,10 +1,11 @@
 Building the CLFS System 
 ========================
 
-**Table of Contents**
+
 
 .. toctree::
    :titlesonly:
+   :caption: Table of Contents
    
    final-system/chapter
    bootable/chapter

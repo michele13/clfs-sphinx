@@ -1,9 +1,9 @@
 Build Directory, Packages, and Patches 
 ======================================
 
-**Table of Contents**
 
 .. toctree::
+    :caption: Table of contents
     introduction
     creatingbuilddir
     packages

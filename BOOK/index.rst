@@ -12,11 +12,12 @@ Version: |version|
 
 **Embedded Architecture (Under Development)**
 
-**Table of Contents**
+
 
 .. toctree::
    :titlesonly:
    :numbered:
+   :caption: Table of Contents
    
    preface/preface
    part1

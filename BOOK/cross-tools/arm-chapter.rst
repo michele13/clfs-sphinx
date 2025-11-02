@@ -1,10 +1,9 @@
 Constructing Cross-Compile Tools (ARM)
 ======================================
 
-**Table of contents**
-
 .. toctree::
     :titlesonly:
+    :caption: Table of contents
 
     common/introduction
     common/cflags
